@@ -1,0 +1,1 @@
+This tool allows to boot linux-m68k from a floppy on a macintosh such as MacII or Quadra 610. With it, you can create rescue disk, or remove the MacOS partition (needed by the legacy penguin booter) from your HD.
